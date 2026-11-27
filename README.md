@@ -27,14 +27,7 @@
    ```bash
    git clone [https://github.com/DrFaithinT/30-c-html.git](https://github.com/DrFaithinT/30-c-html.git)
    ```
-2. 双击打开目录中的 `index.html`（若保留原文件名则打开 `c_lang_30day_guide.html`，推荐使用 Chrome / Edge / Firefox）。
-
-### 部署到 GitHub Pages
-
-1. 将 `c_lang_30day_guide.html` 重命名为 `index.html` 放在仓库根目录。
-2. 打开仓库的 **Settings → Pages**。
-3. 在 **Build and deployment → Source** 中选择 `Deploy from a branch`，分支选 `main`、目录选 `/ (root)`，点击 **Save**。
-4. 等待 1~2 分钟，即可通过 [https://drfaithint.github.io/30-c-html/](https://drfaithint.github.io/30-c-html/) 在线访问。
+2. 双击打开目录中的 `30-c.html`（推荐使用 Chrome / Edge / Firefox）。
 
 ## 项目结构
 
